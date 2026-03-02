@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "FlexMenu"
+version = "1.0.0"
+description = "This is a lightweight Python library for terminal menu interaction that enables keyboard navigation through options, supports cross-platform operation (Windows/Unix/macOS), and provides a clean colored interface with instant user feedback."
+authors = ["qiufeng <appleidqiufeng@outlook.com>"]
+readme = "README.md"
+license = "MIT"
+keywords = ["Flex", "Menu", "FlexMebu"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+
+[tool.poetry.urls]
+"Homepage" = "https://github.com/qiufengcute/FlexMenu"
+"Repository" = "https://github.com/qiufengcute/FlexMenu"
+"Changelog" = "https://github.com/qiufengcute/FlexMenu/blob/main/CHANGELOG.md"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
